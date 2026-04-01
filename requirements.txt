@@ -1,0 +1,24 @@
+# Vector store & embeddings
+chromadb
+sentence-transformers==3.4.1
+
+# LangChain core + integrations
+langchain==0.3.23
+langchain-community==0.3.21
+langchain-groq==0.3.2
+langchain-chroma==0.2.4
+
+# PDF loading
+pypdf==5.4.0
+
+# LangGraph (conversational memory)
+langgraph==0.3.21
+
+# API & UI (used later)
+fastapi==0.115.12
+uvicorn==0.34.0
+streamlit==1.44.0
+
+# Utilities
+python-dotenv==1.1.0
+requests==2.32.3
